@@ -1,0 +1,36 @@
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# Node/React
+node_modules/
+npm-debug.log
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# AWS
+.aws/
+credentials
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
